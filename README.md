@@ -3,13 +3,15 @@
 A structured collection of my accepted solutions to [Codeforces](https://codeforces.com/) problems, organized by difficulty rating and algorithmic topics.
 
 ## Profile
-* **Codeforces Handle:** [your_handle](https://codeforces.com/profile/your_handle)
+* **Codeforces Handle:** [yousufhossainlikhon-spec](https://codeforces.com/profile/yousufhossainlikhon-spec)
 * **Primary Languages:** C++, C, Python, Java
+* **Total Solved (in this repo):** 3
 
 ## Repository Structure
 ```text
 codeforces-solutions/
 ├── 800-rating/
-├── 900-rating/
-├── 1000-rating/
+│   ├── 4A_Watermelon.cpp
+│   ├── 71A_Way_Too_Long_Words.cpp
+│   └── 231A_Team.cpp
 └── README.md
