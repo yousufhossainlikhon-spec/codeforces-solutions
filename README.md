@@ -5,7 +5,7 @@ A structured collection of my accepted solutions to [Codeforces](https://codefor
 ## Profile
 * **Codeforces Handle:** [yousufhossainlikhon-spec](https://codeforces.com/profile/yousufhossainlikhon-spec)
 * **Primary Languages:** C++, C, Python, Java
-* **Total Solved (in this repo):** 5
+* **Total Solved (in this repo):** 7
 
 ## Repository Structure
 ```text
@@ -15,5 +15,7 @@ codeforces-solutions/
 │   ├── 71A_Way_Too_Long_Words.cpp
 │   ├── 231A_Team.cpp
 │   ├── 158A_NextRound.cpp
-│   └── 282A_Bit.cpp
+│   ├── 282A_Bit.cpp
+│   ├── 50A_Domino_Piling.cpp
+│   └── 263A_Beautiful_Matrix.cpp
 └── README.md
